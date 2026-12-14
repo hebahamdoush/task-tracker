@@ -21,7 +21,7 @@ A simple command-line task management application built with Python.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/hebahamdoush/task-tracker.git
 ```
 
 Navigate to the project folder:
@@ -35,7 +35,7 @@ cd task_tracker
 Add a task:
 
 ```bash
-python task_cli.py add "Study Python"
+python task_cli.py add "learn python"
 ```
 
 List all tasks:
